@@ -9,6 +9,10 @@ def test_is_palindrome_false():
     assert not is_palindrome("hello")
 
 
+def test_is_palindrome_empty_string():
+    assert is_palindrome("")
+
+
 def test_count_vowels():
     assert count_vowels("Hello World") == 3
 
