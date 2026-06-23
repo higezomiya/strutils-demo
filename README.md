@@ -1,6 +1,6 @@
 # strutils
 
-Small collection of stirng helper functions for Python.
+Small collection of string helper functions for Python.
 
 ## Functions
 
